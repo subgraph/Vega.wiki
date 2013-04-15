@@ -10,7 +10,7 @@ Returns a RequestLine object, which stores information about the request line as
 
     Header[] request.allHeaders
 
-Returns an array of [Header](https://github.com/subgraph/Vega/wiki/Header-JS-Object) objects.
+Returns an array of [Header](https://github.com/subgraph/Vega/wiki/Header-API-Object) objects.
 
 ## Functions
 
