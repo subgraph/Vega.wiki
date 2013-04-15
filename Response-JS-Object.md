@@ -2,7 +2,7 @@
 
 Response objects store information about a HTTP response.
 
-## Properties:
+## Properties
 
     response.allHeaders
 
@@ -48,7 +48,7 @@ Returns the IPageFingerPrint of the response body.
 
 Returns the time in milliseconds between sending the request and receiving the response.
 
-## Functions:
+## Functions
 
     response.hasHeader(name)
 
@@ -58,6 +58,6 @@ Returns true if a HTTP header exists with the specified name.
 
 Returns the first [Header](https://github.com/subgraph/Vega/wiki/Header-JS-Object) with the specified name, or null if no such header exists.
 
-  response.getHeaders(name)
+    response.getHeaders(name)
 
 Returns an array of [Header](https://github.com/subgraph/Vega/wiki/Header-JS-Object) objects for the given name.  If no such headers exist, returns an empty array.
