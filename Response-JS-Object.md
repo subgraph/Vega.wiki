@@ -6,7 +6,7 @@ Response objects store information about a HTTP response.
 
     response.allHeaders
 
-Returns an array of [Header Header] objects
+Returns an array of [Header](https://github.com/subgraph/Vega/wiki/Header-JS-Object) objects
 
     response.fetchFailed
 
