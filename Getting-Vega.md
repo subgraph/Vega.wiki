@@ -19,12 +19,12 @@ To verify a signature, the signing key must first be download and imported. The 
     $ gpg --import subgraph.asc
     gpg: key 25208C7B: public key "David Mirza Ahmad <dma@subgraph.com>" imported
     gpg: Total number processed: 1
-    gpg:               imported: 1  (RSA: 1)`
+    gpg:               imported: 1  (RSA: 1)
 
 The signature can now be verified. In the following example, we'll verify the signature for the 64-bit version of Vega for Linux. The file ending with the .zip extension is the Vega release and the file ending with the .asc extension is its signature.
 
     [dma@arbiter VegaBuild84]$ gpg --verify VegaBuild-linux.gtk.x86_64.zip.asc
     gpg: Signature made Sat 06 Apr 2013 08:22:55 PM EDT using RSA key ID 25208C7B
-    gpg: Good signature from "David Mirza Ahmad <dma@subgraph.com>"``
+    gpg: Good signature from "David Mirza Ahmad <dma@subgraph.com>"
 
 As you can see on the second line of command output in the above pane, GPG verified the authenticity of the downloaded release of Vega.
