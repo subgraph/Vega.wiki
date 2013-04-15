@@ -16,13 +16,10 @@ Vega releases are cryptographically signed to help verify the authenticity of th
 
 To verify a signature, the signing key must first be download and imported. The key can be obtained at ​https://support.subgraph.com/subgraph.asc. It is then imported into the GPG keyring as follows:
 
-```$ gpg --import subgraph.asc
-
+``$ gpg --import subgraph.asc
 gpg: key 25208C7B: public key "David Mirza Ahmad <dma@subgraph.com>" imported
-
 gpg: Total number processed: 1
-
-gpg:               imported: 1  (RSA: 1)```
+gpg:               imported: 1  (RSA: 1)``
 
 The signature can now be verified. In the following example, we'll verify the signature for the 64-bit version of Vega for Linux. The file ending with the .zip extension is the Vega release and the file ending with the .asc extension is its signature.
 
