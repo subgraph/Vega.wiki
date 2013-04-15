@@ -14,4 +14,4 @@ Port as an integer.
 
     httpHost.schemeName
 
-Scheme name (_http_/_https_).
+Scheme name (http/https).
