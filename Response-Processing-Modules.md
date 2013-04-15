@@ -22,7 +22,7 @@ Every response processing module must declare two things: a module object, and a
 
 If set to true, the property _defaultDisabled_ will cause the module to be unselected by default. This is useful for modules that are unstable or expensive to run.
 
-## 3. _run()_ function
+## 3. _run(request, response, ctx)_ function
 
 The _run()_ function is the entry point for the module. Vega invokes it, passing three parameters:
 
