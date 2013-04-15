@@ -1,4 +1,4 @@
-= Reporting bugs and requesting features
+# Reporting bugs and requesting features
 
 If you have a feature request or find a bug, you can report it to us as an issue in our [Github](https://github.com/subgraph/Vega/issues) issues tracker. 
 
@@ -7,11 +7,11 @@ Before creating an issue, please make sure of the following:
 1. Ensure that you have the latest build.
 2. Search our bug tracking system for duplicate reports.
 
-All tickets should include:
+All issues should include:
 
 * The build number (to get it, "Help -> About Vega")
 
-A bug ticket should include:
+A bug report should include:
 
 * A clear, succinct title that ideally summarizes what occurred and what was happening when the problem occurred. For example, "Scanner fails to follow a 3xx HTTP redirect under certain conditions" or "Proxy stops accepting requests after forwarding a malformed request".
 
