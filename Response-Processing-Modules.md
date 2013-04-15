@@ -26,11 +26,11 @@ If set to true, the property _defaultDisabled_ will cause the module to be unsel
 
 The _run()_ function is the entry point for the module. Vega invokes it, passing three parameters:
 
-_request_:
+* request:
   [Request Object](https://github.com/subgraph/Vega/wiki/Request-JS-Object) representing the original HTTP request.
-_response_:
+* response:
   [Response Object](https://github.com/subgraph/Vega/wiki/Response-JS-Object) representing the original HTTP response. 
-_ctx_:
+* ctx:
   [Response Processing Module Context Object](https://github.com/subgraph/Vega/wiki/Response-Processing-Modules) storing information about the module context. The context object also exposes the Vega API.
 
 ## 4. Request Object
