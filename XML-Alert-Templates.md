@@ -8,7 +8,7 @@ When a module generates an alert, it must pass the name of an XML document to th
 
 The XML schema follows:
 
-``xml
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <alert>
 <title>Test vulnerability</title>
