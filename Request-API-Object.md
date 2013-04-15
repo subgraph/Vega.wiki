@@ -1,6 +1,6 @@
 # Request Objects (Javascript API)
 
-The request object passed to a the _run()_ function of a [ResponseProcessingModules response processing] or the callback function of [BasicModules basic] module is a [org.apache.http.HttpUriRequest] (http://hc.apache.org/httpcomponents-client-ga/httpclient/apidocs/org/apache/http/client/methods/HttpUriRequest.html) object, which extends the [HttpRequest](http://hc.apache.org/httpcomponents-core-ga/httpcore/apidocs/org/apache/http/HttpRequest.html) object.
+The request object passed to a the _run()_ function of a [response processing module](https://github.com/subgraph/Vega/wiki/Response-Processing-Modules) or the callback function of [BasicModules basic] module is a [org.apache.http.HttpUriRequest] (http://hc.apache.org/httpcomponents-client-ga/httpclient/apidocs/org/apache/http/client/methods/HttpUriRequest.html) object, which extends the [HttpRequest](http://hc.apache.org/httpcomponents-core-ga/httpcore/apidocs/org/apache/http/HttpRequest.html) object.
 
 ## Properties
 
