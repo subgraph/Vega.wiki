@@ -1,6 +1,6 @@
 # Reporting bugs and requesting features
 
-If you have a feature request or find a bug, you can report it to us as an issue in our [Github](https://github.com/subgraph/Vega/issues) issues tracker. 
+If you have a feature request or find a bug, you can report it to us as an issue in our [Github issue tracker](https://github.com/subgraph/Vega/issues). 
 
 Before creating an issue, please make sure of the following:
 
