@@ -39,5 +39,4 @@ The XML schema follows:
 		<url address="http://en.wikipedia.com">Learn stuff here</url>
 	</references>
 	
-</alert>
-'''
+</alert>```
