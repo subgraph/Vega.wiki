@@ -2,6 +2,8 @@
 
 ## 1. Intro
 
+![The Vega proxy](https://support.subgraph.com/images/proxy/VegaProxy.png)
+
 The intercepting proxy is situated between the browser and the web server hosting the application being tested. The proxy can peer inside all requests that come from the browser and all responses that are returned from the server. Vega can also intercept requests and responses, holding those of interest, so that they can be modified before being passed on. HTTPS communications are handled with dynamically generated certificates signed by a Vega generated signing certificate that can be imported into the browser certificate store.
 
 Your browser must be configured to use the proxy. Click here for instructions on configuring various browsers to use the Vega proxy.
@@ -32,9 +34,12 @@ Enabling this setting will result in the removal of HTTP headers used by the bro
 
 ## 3. Getting Started
 
+![Start the Vega proxy](https://support.subgraph.com/images/proxy/StartProxy.png)
+
 To turn the proxy on, click the green arrow in the top left corner. To stop the proxy at any time, click the red square. 
 
 ![Proxy status indicator](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/Proxy%20Status%20Indicator.png) ![Proxy on](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/Proxy%20Status%20Indicator%20On.png) 
+
 When the proxy is turned on, the indicator "light" at the bottom will be green. 
 
 ### 4. Browsing through the proxy 
