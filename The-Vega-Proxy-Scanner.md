@@ -29,9 +29,11 @@ The user must then add the site or path to be scanned to the target scope. That 
 Manually;
 ![Edit Target Scope](https://support.subgraph.com/images/proxyscanner/EditTargetScope.png)
 
-### 4. Enable the proxy 
+### 4. Start the proxy 
 
-Enable the Vega proxy, if you have not already done so.
+Start the Vega proxy, if you have not already done so.
+
+![Start the Vega proxy](https://support.subgraph.com/images/proxyscanner/StartVegaProxy.png)
 
 ### 5. Enabling proxy scanning
 
