@@ -42,9 +42,13 @@ Once the proxy is turned on and your browser has been configured to use it, you 
 
 The list of requests can get long, so it's possible to filter the list to narrow it down to only those that may be interesting. To do this, click the sieve icon in the top right corner of the request list. Clicking on an item in the web view will dynamically filter the request log to match the selected item. 
 
+![Adding a request log filter rule](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/Request%20Filter.png)
+
 Request filter rules can then then be set, for example to list only those requests where the hostname contains "subgraph". Once filter rules have been added to the list, only those requests and responses matching all of the filters will be displayed. 
 
-Clicking the green cycle icon beside the sieve icon clears the request filter.
+![Reset the requestl log filter.](https://support.subgraph.com/images/proxy/ResetRequestLogFilter.png)
+
+Request logs indicate the presence of filter rules visually by alternating the background color of rows (requests) between cyan and white. Clicking the green cycle icon beside the sieve icon clears the request filter.
 
 We will now introduce the message viewer, the framework for visually representing HTTP request and response data. Click on a request to see open it in the message viewer. 
 
