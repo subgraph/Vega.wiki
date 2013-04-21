@@ -4,8 +4,11 @@
           border-spacing: 0; 
           border: 1px solid #000; 
           padding: 0"
-
-|  [[About|About Vega]]    ||   Vega Scanner   ||   Extending Vega with the API
+! align="left"| Trying Vega
+! Using Vega
+! Extending Vega
+|-
+|  [[About|About Vega]]    ||  Using the Vega Scanner   ||   Extending Vega with the API
 |-
 |  [[Getting-Vega|Get Vega]]   ||   [[The-Vega-Proxy|Using the Vega Proxy]]     ||   Building Vega
 |-
