@@ -1,4 +1,4 @@
-= Vega documentation
+== Vega documentation
 
 {| style="border-collapse: separate; 
           border-spacing: 0; 
