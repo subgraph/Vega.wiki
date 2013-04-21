@@ -36,7 +36,11 @@ When the proxy is turned on, the indicator "light" at the bottom will be green.
 
 ### 4. Browsing through the proxy 
 
-Once the proxy is turned on and your browser has been configured to use it, you can begin using it to browse the web. As you do so, the request viewer will begin to be populated with requests and responses as they are logged. Responses received through the proxy are also passed through scanner response processing modules. These modules can be configured by clicking on the wrench icon beside the start and stop icons in the top left corner. 
+Once the proxy is turned on and your browser has been configured to use it, you can begin using it to browse the web. As you do so, the request viewer will begin to be populated with requests and responses as they are logged. Responses received through the proxy are also passed through scanner response processing modules. These passive modules can be configured by clicking on the wrench icon beside the start and stop icons in the top left corner. 
+
+![Proxy modules](https://support.subgraph.com/images/proxyscanner/ProxyScanModulesSelect.png)
+
+Active scanning can be enabled when the proxy scanner is enabled and the resource accessed matches the target scope. For more information on active scanning, click ![here](https://github.com/subgraph/Vega/wiki/The-Vega-Proxy-Scanner).
 
 ### 5. The request log and filters
 
@@ -48,7 +52,7 @@ Request filter rules can then then be set, for example to list only those reques
 
 ![Reset the requestl log filter.](https://support.subgraph.com/images/proxy/ResetRequestLogFilter.png)
 
-Request logs indicate the presence of filter rules visually by alternating the background color of rows (requests) between cyan and white. Clicking the green cycle icon beside the sieve icon clears the request filter.
+Request logs indicate the presence of filter rules visually by alternating the background color of rows (requests) between light and dark shades of cyan. Clicking the green cycle icon beside the sieve icon clears the request filter.
 
 We will now introduce the message viewer, the framework for visually representing HTTP request and response data. Click on a request to see open it in the message viewer. 
 
