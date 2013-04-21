@@ -8,6 +8,8 @@ Your browser must be configured to use the proxy. Click here for instructions on
 
 ## 2. Preferences
 
+![Proxy preferences](https://support.subgraph.com/images/proxy/ProxyPreferences.png)
+
 Before using the proxy, you may want to configure its preferences. To do that, click on the "Window" menu item and select preferences. Here you can configure the following settings: 
 
 * Default User-Agent
@@ -32,6 +34,7 @@ Enabling this setting will result in the removal of HTTP headers used by the bro
 
 To turn the proxy on, click the green arrow in the top left corner. To stop the proxy at any time, click the red square. 
 
+![Proxy status indicator](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/Proxy%20Status%20Indicator.png) ![Proxy on](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/Proxy%20Status%20Indicator%20On.png) 
 When the proxy is turned on, the indicator "light" at the bottom will be green. 
 
 ### 4. Browsing through the proxy 
