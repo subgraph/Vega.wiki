@@ -6,6 +6,8 @@ When you start Vega for the first time, you will be in the scanner perspective. 
 
 ## 2. The scanner perspective
 
+![Scanner perspective](http://support.subgraph.com/images/scanner/ScannerPerspective.png)
+
 The screenshot below shows the complete Vega scanner perspective. The parts that comprise it, such as "Website View", "Scan Info", etc., are moveable. To restore to the original layout, click on the "Window" menu item and select "Reset Perspective". This will reassemble the UI parts into this arrangement. This does not affect the data or operation of any current scan. 
 
 ## 3. Workspaces
@@ -60,13 +62,21 @@ To start a scan, click the new scan icon at the top left corner. Alternatively, 
 
 This will cause the New Scan wizard to open. 
 
-Modules
+![New scan wizard](http://support.subgraph.com/images/scanner/NewScanWizard.png)
+
+The user can either supply a base URI As the target, or edit a target scope. Target scopes allow multiple base URIs and exclusions that will not be scanned by Vega. Another way to add or remove resources from a target path is via the web view.
+
+For this tutorial, we will just enter a base URI. Clicking next will advance to the next wizard page.
+
+## 8. Modules
+
+![Scanner modules](http://support.subgraph.com/images/scanner/NewScanWizard2.png)
 
 Modules are units of extended functionality written in Javascript (the Vega engine is written in Java, but includes the ​Rhino JS interpreter). Vega supports two kinds of modules:
 
 Basic Modules
 
-    These run on path state nodes, which include:
+    These run on path state nodes and perform active fuzzing, including:
 
     URIs that are known to be files or directories
     URIs with parameters, with each parameter being a distinct path state node 
@@ -79,6 +89,21 @@ Both types of modules can store information in the shared knowledge base and gen
 
 Remember: experiment with Vega on servers that belong to you and are not in production use. 
 
+## 9. Authentication and cookies
+
+![Authentication and cookies](https://support.subgraph.com/images/scanner/NewScanWizard3.png)
+
+Vega supports the configuration of credentials for performing automated scans while authenticated to the application or server. These credentials include:
+
+* Basic HTTP
+* Digest HTTP
+* NTLM
+* Macro (form based authentication)
+
+Credentials must be configured using Identities. The Vega Identities feature has its own Wiki page here.
+
+Vega also permits the configuration of cookies that will be sent with all scanner requests. These can be added individually through the Wizard UI.
+ 
 ## 9. Running a Scan
 
 Vega will start crawling the target web application. Vega sends many requests. This is because in addition to analyzing the page content, the crawling engine does several tests on each potential path, trying to determine if it is a file or a directory. Vega also compares pages to each other, and tries to figure out what the 404 page looks like. Vega modules also send their own requests. 
