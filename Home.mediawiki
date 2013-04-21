@@ -1,7 +1,7 @@
 {|
-|  [[About]]    ||   Vega Scanner   ||   Extending Vega with the API
+|  [[About|About Vega]]    ||   Vega Scanner   ||   Extending Vega with the API
 |-
-|   Installing Vega    ||   Vega Proxy     ||   Building Vega
+|  [[Installing-Vega|Installing Vega]]    ||   Vega Proxy     ||   Building Vega
 |-
 |   Get Vega   || Proxy Scanner ||  Reporting Bugs
 |}
