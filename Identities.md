@@ -1,6 +1,6 @@
 # Identities and Macros
 
-Identities store credential sets for the Vega automated scanner. 
+Identities store credential sets for the Vega automated scanner:
 * HTTP Basic/Digest
 * NTLM
 * Form-based authentication (via Macros, see below)
