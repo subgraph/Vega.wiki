@@ -23,7 +23,7 @@ Click [[here|The-Vega-Proxy]] for a tutorial on how to use the Vega proxy.
 
 ### 2. Create a new identity (as depicted above)
 
-Select _macro_ as the credential type, and click _Next_.
+Select _macro_ as the credential type, and click _Next >_.
 
 ### 3. Click _Create macro_
 
