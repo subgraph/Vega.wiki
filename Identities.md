@@ -19,7 +19,7 @@ Macros are stored requests representing client login sequences. Vega allows for 
 
 ### 1. Log into to the application through the proxy
 
-Click [[here|The-Vega-Proxy]] for a tutorial on how to use the Vega proxy.
+You must do this so that Vega records the login request with the credentials, so that it can be replayed later automatically. Click [[here|The-Vega-Proxy]] for a tutorial on how to use the Vega proxy. 
 
 ### 2. Create a new identity (as depicted above)
 
