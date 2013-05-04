@@ -8,4 +8,4 @@ When the proxy scanner is enabled, Vega scans target paths with any cookies used
 
 ## Automated scanning with [[Identities]]
 
-Vega supports a mechanism - 'Identities' - for supplying credentials to an application prior to an automated scan. This includes HTTP Basic/Digest, NTLM, and form based authentication (implemented with [[macros|macros]] in Vega).
+Vega supports a mechanism - 'Identities' - for supplying credentials to an application prior to an automated scan. This includes HTTP Basic/Digest, NTLM, and form based authentication (implemented with [[macros|Identities]] in Vega).
