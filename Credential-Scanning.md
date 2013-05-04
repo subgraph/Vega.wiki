@@ -1,8 +1,11 @@
 # Credential scanning
 
-Vega supports a few different ways to scan with credentials. The two we commend are 
+Vega supports a few different ways to scan with credentials. The two we recommend are:
 
 1. Use the [[proxy scanner|The-Vega-Proxy-Scanner]] for semi-automated scanning 
 
+When the proxy scanner is enabled, Vega scans target paths with any cookies used by the client, preserving authenticated sessions during scanning. To do this, just log into your application through the proxy, ensure that scope includes the target, and browse with proxy scanning enabled.
+
 2. Automated scanning with [[Identities]]
 
+Vega supports a mechanism - 'Identities' - for supplying credentials to an application prior to an automated scan. This includes HTTP Basic/Digest, NTLM, and form based authentication (implemented with [[macros|macros]] in Vega).
