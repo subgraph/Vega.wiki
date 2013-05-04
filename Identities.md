@@ -10,6 +10,6 @@
 
 ![Macro Creation Finish](https://support.sugbgraph.com/images/CredentialScan/MacroCreateFinish.png)
 
-![Finish Identity Creation](https://support.subgraph.com/images/FinishIdentityCreateMacro.png)
+![Finish Identity Creation](https://support.subgraph.com/images/CredentialScan/FinishIdentityCreateMacro.png)
 
-![Start a Scan With the Identity](https://support.subgraph.com/images/StartScanIdentity.png)
+![Start a Scan With the Identity](https://support.subgraph.com/images/CredentialScan/StartScanIdentity.png)
