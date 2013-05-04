@@ -43,13 +43,20 @@ If you want to try some of the newest features, check out the development branch
 3. The builds will be in:
 
   $ ls build/stage/I.VegaBuild/
+
   compilelogs/
+
   VegaBuild-linux.gtk.x86.zip        
+
   VegaBuild-macosx.cocoa.x86_64.zip  
+
   VegaBuild-linux.gtk.x86_64.zip     
+
   VegaBuild-win32.win32.x86.zip      
+
   VegaBuild-macosx.cocoa.x86.zip     
-  VegaBuild-win32.win32.x86_64.zip`
+
+  VegaBuild-win32.win32.x86_64.zip
 
 ## Building within Eclipse
 
