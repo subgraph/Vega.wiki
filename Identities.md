@@ -8,7 +8,7 @@
 
 !(Macro Item Selector)[https://support.subgraph.com/images/CredentialScan/MacroItemSelector.png]
 
-!(Macro Creation Finish)[https://supprot.sugbgraph.com/images/CredentialScan/MacroCreateFinish.png]
+!(Macro Creation Finish)[https://support.sugbgraph.com/images/CredentialScan/MacroCreateFinish.png]
 
 !(Finish Identity Creation)[https://support.subgraph.com/images/FinishIdentityCreateMacro.png]
 
