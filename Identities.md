@@ -1,4 +1,4 @@
-# Identities & Macros
+# Identities and Macros
 
 Identities store credential sets for the Vega automated scanner. 
 
