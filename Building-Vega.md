@@ -10,24 +10,23 @@ To build Vega you must first obtain the latest source code.  To download it from
 
 1. Create a directory for the source tree:
 
- `$ mkdir subgraph
+  $ mkdir subgraph
 
-  $ cd subgraph`
+  $ cd subgraph
 
 2. Use git to fetch the most recent source:
 
-`
   $ git clone git://github.com/subgraph/Vega.git
-`
+
 ## Bleeding edge
 
 If you want to try some of the newest features, check out the development branch before building:
 
-`
+
   $ cd Vega
  
   $ git checkout develop
-`
+
 
 ## Building from the command line
 
@@ -35,22 +34,22 @@ If you want to try some of the newest features, check out the development branch
 
 1. Change to the Vega directory
 
-
-`  $ cd Vega
-`
+  $ cd Vega
 
 2. Run the ant script
-
 
   $ ant
 
 3. The builds will be in:
 
-  $ ls build/stage/I.VegaBuild/
-  VegaBuild-linux.gtk.x86.zip        VegaBuild-macosx.cocoa.x86_64.zip  compilelogs/
-  VegaBuild-linux.gtk.x86_64.zip     VegaBuild-win32.win32.x86.zip      
-  VegaBuild-macosx.cocoa.x86.zip     VegaBuild-win32.win32.x86_64.zip   
-
+`$ ls build/stage/I.VegaBuild/
+compilelogs/
+VegaBuild-linux.gtk.x86.zip        
+VegaBuild-macosx.cocoa.x86_64.zip  
+VegaBuild-linux.gtk.x86_64.zip     
+VegaBuild-win32.win32.x86.zip      
+VegaBuild-macosx.cocoa.x86.zip     
+VegaBuild-win32.win32.x86_64.zip`
 
 ## Building within Eclipse
 
