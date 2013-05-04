@@ -59,7 +59,7 @@ http://www.eclipse.org/downloads/
 
 ![Download Eclipse](https://support.subgraph.com/images/building/EclipseDownload.png)
 
-### 2. Create a new workspace
+### 2. Create a new Workspace
 
 ![Create Workspace](https://support.subgraph.com/images/building/Workspace.png)
 
