@@ -1,15 +1,39 @@
 # Identities
 
+Identities store credential sets for the Vega automated scanner. 
+
 ## Creating Identities
+
+To create an identity, click on the Identity icon in the lower right part of the scanner perspective.
 
 ![Creating an Identity](https://support.subgraph.com/images/CredentialScan/CreateIdentity.png)
 
+Creating identities representing HTTP Basic, HTTP Digest, and NTLM credentials is straightforward. 
+
+## Macros
+
+Macros are stored requests representing client login sequences. Vega allows for the user to replay a login request made recorded by the proxy prior to an automated scan. This permits the automated scanner to authenticate itself to the application. 
+
+### 1. Log into to the application through the proxy
+
+### 2. Create a new identity
+
+### 3. Click _Create macro_
+
 ![Macro Editor](https://support.subgraph.com/images/CredentialScan/MacroEditor.png)
+
+### 4. Click _Add item_ and find the POST request for your login through the proxy
 
 ![Macro Item Selector](https://support.subgraph.com/images/CredentialScan/MacroItemSelector.png)
 
+### 5. Highlight the item and click _finish_
+
 ![Macro Creation Finish](https://support.sugbgraph.com/images/CredentialScan/MacroCreateFinish.png)
 
+### 6. Finish creating the identity, now bound to the macro you just created
+
 ![Finish Identity Creation](https://support.subgraph.com/images/CredentialScan/FinishIdentityCreateMacro.png)
+
+### 7. You may now perform an authenticated automated scan (don't forget to exclude the application logout link..) 
 
 ![Start a Scan With the Identity](https://support.subgraph.com/images/CredentialScan/StartScanIdentity.png)
