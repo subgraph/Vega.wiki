@@ -21,9 +21,9 @@ Macros are stored requests representing client login sequences. Vega allows for 
 
 Click [[here|The-Vega-Proxy]] for a tutorial on how to use the Vega proxy.
 
-### 2. Create a new identity
+### 2. Create a new identity (as depicted above)
 
-![Create new identity](https://support.subgraph.com/images/CreateIdentity.png)
+Select _macro_ as the credential type, and click _Next_.
 
 ### 3. Click _Create macro_
 
