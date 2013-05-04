@@ -10,22 +10,24 @@ To build Vega you must first obtain the latest source code.  To download it from
 
 1. Create a directory for the source tree:
 
-  $ mkdir subgraph
-  $ cd subgraph
+ `$ mkdir subgraph
+
+  $ cd subgraph`
 
 2. Use git to fetch the most recent source:
 
-
+`
   $ git clone git://github.com/subgraph/Vega.git
-
+`
 ## Bleeding edge
 
 If you want to try some of the newest features, check out the development branch before building:
 
-
+`
   $ cd Vega
+ 
   $ git checkout develop
-
+`
 
 ## Building from the command line
 
@@ -34,8 +36,8 @@ If you want to try some of the newest features, check out the development branch
 1. Change to the Vega directory
 
 
-  $ cd Vega
-
+`  $ cd Vega
+`
 
 2. Run the ant script
 
