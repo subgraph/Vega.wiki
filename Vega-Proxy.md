@@ -163,3 +163,5 @@ Select "Certificates", and then "File->Import".
 Locate the downloaded "ca.crt" file and then import it. The CA certificate will now be in the OS X certificate store. 
 
 [[Home]] > [[Vega-Proxy]] 
+
+Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
