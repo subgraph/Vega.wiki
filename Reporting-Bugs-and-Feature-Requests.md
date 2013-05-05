@@ -34,3 +34,5 @@ Using your real contact information when filing the report will enable our staff
 It is better to include too much information than not enough! The more information you provide, the more likely it is the bug will be identified and fixed.
 
 [[Home]] > [[Reporting-Bugs-and-Feature-Requests]] 
+
+Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
