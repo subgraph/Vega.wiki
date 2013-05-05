@@ -65,3 +65,5 @@ Returns the first [[Header|Header-Object]] with the specified name, or null if n
 Returns an array of [[Header|Header-Object]] objects for the given name.  If no such headers exist, returns an empty array.
 
 [[Home]] > [[API]] > [[Response-Object]]
+
+Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
