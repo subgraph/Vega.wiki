@@ -15,3 +15,5 @@ A String storing the header name.
 A String storing the header value.
 
 [[Home]] > [[API]] > [[Header-Object]]
+
+Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
