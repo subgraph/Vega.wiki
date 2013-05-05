@@ -23,3 +23,5 @@ Freenode: #subgraph
 http://www.subgraph.com
 
 [[Home]] > [[Contact]]
+
+![Subgraph Vega](https://support.subgraph.com/images/AboutVega/vega_small.png)
