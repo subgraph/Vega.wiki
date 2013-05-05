@@ -1,7 +1,5 @@
 [[Home]] > [[Contact]]
 
-# Reaching Subgraph
-
 For filing bugs or requesting features, we kindly ask that the github issue tracking system be used. Guidelines are [[here|Reporting-Bugs-and-Feature-Requests]]. For anything else, including general feedback, Subgraph can be reached via:
 
 ## Email
