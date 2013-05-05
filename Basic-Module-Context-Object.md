@@ -52,12 +52,15 @@ The callback function passed to the function used to generate three requests mus
 
     handler(request, response, ctx)
 
- _request_:
- Object representing the original HTTP request.
- _response_:
- Object representing the HTTP response.
- _ctx_:
- Object storing information about the module context. The context object also exposes the Vega API.
+_request_:
+  Object representing the original HTTP request.
+
+_response_:
+  Object representing the HTTP response.
+
+_ctx_:
+
+  Object storing information about the module context. The context object also exposes the Vega API.
 
 ## Tracking Multiple Responses
 
@@ -148,20 +151,21 @@ The request and response parameters are the same objects as were passed to the _
 
 The final parameter is a properties object, which is defined in this example anonymously. The properties object has as properties the following key/value pairs:
 
- _output_:
+_output_:
 
-   A segment of data to be used in the "output" section of the alert. For example: matched content from the response body.
+  A segment of data to be used in the "output" section of the alert. For example: matched content from the response body.
 
- _resource:
+_resource_:
 
   The affected resource, to be included in the alert. This is often the URI, but it could be part of the URI.
 
- _param_: 
+_param_: 
 
   The implicated parameter (if applicable).
 
- _key_: 
-   A unique string that can be used to prevent the generation of multiple alerts for the same issue. The scheme for generating such a string will depend on the characteristics of the module and is up to the module writer to design. In the below example, the key is the URI (without parameters). This is relatively simple, and more complex schemes to prevent duplicate alerts may be necessary (e.g. incorporating detected data from the response.):
+_key_:
+  
+  A unique string that can be used to prevent the generation of multiple alerts for the same issue. The scheme for generating such a string will depend on the characteristics of the module and is up to the module writer to design. In the below example, the key is the URI (without parameters). This is relatively simple, and more complex schemes to prevent duplicate alerts may be necessary (e.g. incorporating detected data from the response.):
 
       var key = request.requestLine.uri;
       var index = sub.indexOf('?');
