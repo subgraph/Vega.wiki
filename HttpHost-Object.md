@@ -19,3 +19,5 @@ Port as an integer.
 Scheme name (http/https).
 
 [[Home]] > [[API]] > [[HttpHost-Object]]
+
+Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
