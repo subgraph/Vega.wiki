@@ -61,4 +61,4 @@ The Vega scanner owes much to the innovative work implemented in [Skipfish](http
 
 Have feedback on our documentation? Please [[tell us|Contact]].
 
-![Subgraph Vega](https://support.subgraph.com/images/AboutVega/subgraph.png)
+![Subgraph Vega](https://support.subgraph.com/images/subgraph_logo_black.png)
