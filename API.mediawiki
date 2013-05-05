@@ -24,3 +24,5 @@
 |}
 
 [[Home]] > [[API]]
+
+Have feedback on our documentation? Please [[Contact|tell us]].
