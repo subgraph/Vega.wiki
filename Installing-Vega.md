@@ -1,4 +1,4 @@
-[[Home]] > [[Troubleshooting]] 
+[[Home]] > [[Installing-Vega]] 
 
 There are some known issues with the Vega beta that may affect Linux and Windows users. 
 
@@ -29,6 +29,8 @@ See the [Troubleshooting](https://github.com/subgraph/Vega/wiki/Troubleshooting)
 
 3. Double click the Vega icon.
 
-[[Home]] > [[Troubleshooting]] 
+## Once you are running: [[Getting Started With Vega|Vega-Scanner - part 1 of 4]]
+
+[[Home]] > [[Installing-Vega]] 
 
 Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
