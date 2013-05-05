@@ -46,3 +46,5 @@ The Vega API for modules is exposed through the [[Basic Module Context Object|Ba
 Basic modules can queue additional requests to be sent and register callbacks to handle the responses. These can be entirely new requests or fuzzing of parametric or non-parametric path state nodes. The API for this is documented in the [[BasicModule Context|BasicModule-Context-Object]] wiki page. The callback functions perform the analysis of the vulnerability check and can generate an alert, if appropriate to do so.
 
 [[Home]] > [[API]] > [[Basic-Modules]]
+
+Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
