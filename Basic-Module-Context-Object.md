@@ -1,3 +1,7 @@
+# Basic Module Context Object
+
+The basic module context object exposes the Vega [[API]] to the module.
+
 ## Obtaining the Pathstate Object
 
 The module can get information about the [[PathState node|PathState-Object]] that it is associated with the context by requesting the [[PathState object|PathState-Object]]. Module developers should become familiar with this data structure.
