@@ -2,7 +2,7 @@
 
 # About Vega
 
-![Subgraph Vega](https://support.subgraph.com/trac/raw-attachment/wiki/AboutVega/vega_small.png)
+![Subgraph Vega](https://support.subgraph.com/images/AboutVega/vega_small.png)
 
 ## What is Vega?
 
@@ -60,3 +60,5 @@ The Vega scanner owes much to the innovative work implemented in [Skipfish](http
 [[Home]] > [[About]] 
 
 Have feedback on our documentation? Please [[tell us|Contact]].
+
+![Subgraph Vega](https://support.subgraph.com/images/AboutVega/subgraph.png)
