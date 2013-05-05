@@ -1,6 +1,6 @@
 # Response Processing Modules: Context OBject
 
-The context object stores information about the module's environment (scan environment or proxy) and exposes the Vega API for generating alerts and accessing the knowledgebase. The context for a response processing module is different than the context for basic modules.
+The context object stores information about the module's environment (scan environment or proxy) and exposes the Vega [[API]] for generating alerts and accessing the knowledgebase. The context for a response processing module is different than the context for basic modules.
 
 ### 6.1 Generating Alerts
 
