@@ -1,4 +1,4 @@
-[[File:https://support.subgraph.com/images/AboutVega/vega_small.png]]
+[https://support.subgraph.com/images/AboutVega/vega_small.png]
 
 == Vega Documentation ==
 
