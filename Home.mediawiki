@@ -19,4 +19,4 @@
 |  [[Getting-Help|Getting Help]] || - || - 
 |}
 
-Feedback on our documentation? Please [[Contact|tell us]]!
+Have feedback on our documentation? Please [[Contact|tell us]].
