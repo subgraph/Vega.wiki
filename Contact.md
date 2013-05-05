@@ -1,7 +1,5 @@
 [[Home]] > [[Contact]]
 
-![Subgraph Vega](https://support.subgraph.com/images/subgraph-logo-black.png)
-
 For filing bugs or requesting features, we kindly ask that the github issue tracking system be used.
 
 * Guidelines for this are [[here|Reporting-Bugs-and-Feature-Requests]]. 
@@ -23,5 +21,7 @@ Freenode: #subgraph
 ## Web
 
 http://www.subgraph.com
+
+![Subgraph](https://support.subgraph.com/images/subgraph-logo-black.png)
 
 [[Home]] > [[Contact]]
