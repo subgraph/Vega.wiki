@@ -1,4 +1,4 @@
-# Reporting bugs and requesting features
+[[Home]] > [[Reporting-Bugs-and-Feature-Requests]] 
 
 If you have a feature request or find a bug, you can report it to us as an issue in our [Github issue tracker](https://github.com/subgraph/Vega/issues). 
 
@@ -33,3 +33,4 @@ Using your real contact information when filing the report will enable our staff
 
 It is better to include too much information than not enough! The more information you provide, the more likely it is the bug will be identified and fixed.
 
+[[Home]] > [[Reporting-Bugs-and-Feature-Requests]] 
