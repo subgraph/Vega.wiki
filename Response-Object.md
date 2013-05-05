@@ -30,7 +30,7 @@ Returns the [HttpResponse](http://hc.apache.org/httpcomponents-core-ga/httpcore/
 
     response.host
 
-Returns the [[HttpHost]] describing the host the request was sent to.
+Returns the [[HttpHost|HttpHost-Object]] describing the host the request was sent to.
 
     response.bodyAsString
 
