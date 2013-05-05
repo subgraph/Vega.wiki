@@ -30,3 +30,5 @@ The signature can now be verified. In the following example, we'll verify the si
 As you can see on the second line of command output in the above pane, GPG verified the authenticity of the downloaded release of Vega.
 
 [[Home]] > [[Getting-Vega]] 
+
+Have feedback on our documentation? Please [[tell us|Contact]].
