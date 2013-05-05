@@ -16,7 +16,7 @@
 |-
 |  [[HttpHost-Object|HttpHost Objects]] || [[IWebPath-Object|IWebPathObjects]] || 
 |- 
-|  || || 
+|  ||  || 
 |-
-|  || ||
+|  || [[IWebPath-Object|IWebPathObjects]] ||
 |}
