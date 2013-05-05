@@ -1,5 +1,7 @@
 == Vega Documentation ==
 
+[[https://support.subgraph.com/images/AboutVega/vega_small.png]]
+
 {| style="border-collapse: separate; 
           border-spacing: 0; 
           border: 1px solid #000; 
@@ -18,7 +20,5 @@
 |-
 |  [[Getting-Help|Getting Help]] || - || - 
 |}
-
-[[https://support.subgraph.com/images/AboutVega/vega_small.png]]
 
 Have feedback on Vega? Our documentation? Please [[Contact|tell us]].
