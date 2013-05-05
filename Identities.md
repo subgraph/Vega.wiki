@@ -48,3 +48,5 @@ Select _macro_ as the credential type, and click _Next_.
 ![Start a Scan With the Identity](https://support.subgraph.com/images/CredentialScan/StartScanIdentity.png)
 
 [[Home]] > [[Identities]] 
+
+Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
