@@ -12,7 +12,7 @@
 |-
 |  [[Response-JS-Object|Response Objects]]   ||   [[BasicModules|Basic (Injection) Modules]]     ||   
 |-
-|  [[Header|Header Objects]]   || [[PathState|PathState Objects]] ||  
+|  [[Header-Object|Header Objects]]   || [[PathState|PathState Objects]] ||  
 |-
 |  [[HttpHost|HttpHost Objects]] || [[IWebPath-JS-Object|IWebPathObjects]] || 
 |}
