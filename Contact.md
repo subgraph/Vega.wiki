@@ -24,4 +24,4 @@ http://www.subgraph.com
 
 [[Home]] > [[Contact]]
 
-![Subgraph Vega](https://support.subgraph.com/images/AboutVega/subgraph.png)
+![Subgraph Vega](https://support.subgraph.com/images/subgraph-logo-black.png)
