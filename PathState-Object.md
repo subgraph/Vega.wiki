@@ -8,7 +8,7 @@ Basic modules are run on path state nodes. A basic module can obtain the object 
 
     IWebPath pathstate.getPath()
 
-Returns the [[IwebPath-Object|IWebPath object]] representing the path of the path state node.
+Returns the [[IWebPath object|IWebPath-Object]] representing the path of the path state node.
 
     boolean pathstate.isParametric()
 
