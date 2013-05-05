@@ -31,3 +31,5 @@ Returns one of the following types:
 * PATH_FILE
 
 [[Home]] > [[API]] > [[IWebPath-Object]]
+
+Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
