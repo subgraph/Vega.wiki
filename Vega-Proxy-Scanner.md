@@ -51,7 +51,7 @@ The icon in the bottom left corner will blink to notify the user of an alert gen
 
 ![Proxy scanner alert](https://support.subgraph.com/images/proxyscanner/ProxyScannerAlert.png)
 
-## Continue to the next user guide: [[Authenticated Automated Scanning|Credential-Scanning]]
+## Continue to the next user guide: [[Authenticated Scanning with Identities|Identities]]
 
 [[Home]] > [[Vega-Proxy-Scanner]] 
 
