@@ -16,7 +16,7 @@
 |-
 |  [[HttpHost-Object|HttpHost Objects]] || [[Basic-Module-Context-Object|Basic Module Context Object]] ||   
 |- 
-|    || [[PathState-Object|PathState Objects]] || n/a 
+|  -  || [[PathState-Object|PathState Objects]] ||   
 |-
-|    || [[IWebPath-Object|IWebPathObjects]] || n/a
+|  -  || [[IWebPath-Object|IWebPathObjects]] ||   
 |}
