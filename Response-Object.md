@@ -6,7 +6,7 @@ Response objects store information about a HTTP response.
 
     response.allHeaders
 
-Returns an array of [Header](https://github.com/subgraph/Vega/wiki/Header-JS-Object) objects
+Returns an array of [[Header|Header-Object]] objects
 
     response.fetchFailed
 
@@ -22,7 +22,7 @@ Returns the HTTP response status code as an integer.
 
     response.originalRequest
 
-Returns the [Request object](https://github.com/subgraph/Vega/wiki/Request-JS-Object) which was sent.
+Returns the [[Request object|Request-Object]] which was sent.
 
     response.rawResponse
 
@@ -30,7 +30,7 @@ Returns the [HttpResponse](http://hc.apache.org/httpcomponents-core-ga/httpcore/
 
     response.host
 
-Returns the [HttpHost](https://github.com/subgraph/Vega/wiki/HttpHost-JS-Object) describing the host the request was sent to.
+Returns the [[HttpHost]] describing the host the request was sent to.
 
     response.bodyAsString
 
@@ -56,8 +56,8 @@ Returns true if a HTTP header exists with the specified name.
 
     response.getFirstHeader(name)
 
-Returns the first [Header](https://github.com/subgraph/Vega/wiki/Header-JS-Object) with the specified name, or null if no such header exists.
+Returns the first [[Header|Header-Object]] with the specified name, or null if no such header exists.
 
     response.getHeaders(name)
 
-Returns an array of [Header](https://github.com/subgraph/Vega/wiki/Header-JS-Object) objects for the given name.  If no such headers exist, returns an empty array.
+Returns an array of [[Header|Header-Object]] objects for the given name.  If no such headers exist, returns an empty array.
