@@ -31,4 +31,4 @@ See the [Troubleshooting](https://github.com/subgraph/Vega/wiki/Troubleshooting)
 
 [[Home]] > [[Troubleshooting]] 
 
-Have feedback on our documentation? Please [[tell us|Contact]].
+Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
