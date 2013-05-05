@@ -10,9 +10,9 @@
 |-
 |  [[About|About Vega]]    ||  [[The-Vega-Scanner|Using the Vega Scanner]]   ||   [[API|Extending Vega with the API]]
 |-
-|  [[Getting-Vega|Get Vega]]   ||   [[The-Vega-Proxy|Using the Vega Proxy]]     ||   [[Building-Vega|Building Vega]]
+|  [[Getting-Vega|Get Vega]]   ||   [[The-Vega-Proxy|Using the Vega Proxy]]     ||   [[ExampleModules|Example Modules]]
 |-
-|  [[Installing-Vega|Installing Vega]]   || [[The-Vega-Proxy-Scanner|Using the Proxy Scanner]] ||  [[Reporting-Bugs-and-Feature-Requests|Reporting Bugs & Requesting Features]]
+|  [[Installing-Vega|Installing Vega]]   || [[The-Vega-Proxy-Scanner|Using the Proxy Scanner]] ||  [[Building-Vega|Building Vega from Source]]
 |-
-|  [[Troubleshooting|Installation Troubleshooting]] || [[Credential-Scanning|Scanning with Credentials]] || 
+|  [[Troubleshooting|Installation Troubleshooting]] || [[Credential-Scanning|Scanning with Credentials]] || [[Reporting-Bugs-and-Feature-Requests|Reporting Bugs & Requesting Features]]
 |}
