@@ -8,7 +8,7 @@
 ! Using Vega
 ! Extending Vega
 |-
-|  [[About|About Vega]]    ||  [[The-Vega-Scanner|Using the Vega Scanner]]   ||   Extending Vega with the API
+|  [[About|About Vega]]    ||  [[The-Vega-Scanner|Using the Vega Scanner]]   ||   [[API|Extending Vega with the API]]
 |-
 |  [[Getting-Vega|Get Vega]]   ||   [[The-Vega-Proxy|Using the Vega Proxy]]     ||   [[Building-Vega|Building Vega]]
 |-
