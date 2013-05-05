@@ -14,7 +14,7 @@ Returns a boolean value indicating if the scanner failed to retrieve the request
 
     response.document
 
-Returns an [HtmlDocument HTMLDocument] object if the response content is HTML, _null_ otherwise.
+Returns an [[HtmlDocument|HTMLDocument-Object]] object if the response content is HTML, _null_ otherwise.
 
     response.code
 
