@@ -1,3 +1,5 @@
+[[Home]] > [[Troubleshooting]] 
+
 # Troubleshooting
 
 ## Installation issues on Windows
@@ -15,3 +17,5 @@ Vega requires WebKit 1.0 and will fail if it is not installed. It can be install
 ### On Fedora systems:
 
 `sudo yum install webkitgtk`
+
+[[Home]] > [[Troubleshooting]] 
