@@ -52,7 +52,7 @@ A detailed description of the [RequestObject Request Object] can be found on its
 
 A detailed description of the [ResponseObject Response Object] can be found on its Wiki page.
 
-## 6. Context Object ( _ctx_ ) #ctx
+## 6. Context Object ( _ctx_ ) 
 
 The context object stores information about the module's environment (scan environment or proxy) and exposes the Vega API for generating alerts and accessing the knowledgebase. The context for a response processing module is different than the context for basic modules.
 
