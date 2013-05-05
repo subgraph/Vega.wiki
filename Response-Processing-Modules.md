@@ -35,26 +35,31 @@ The _run()_ function is the entry point for the module. Vega invokes it, passing
 
 ## 4. Request Object
 
-The request parameter is a ''org.apache.http.[RequestObject HttpRequest]'' object storing the original request for which the response is being processed. The module can access properties of this object such as the request line (which contains the URI) and headers.
+The request parameter is a _org.apache.http._[[HttpRequest|Request-Object]] object storing the original request for which the response is being processed. The module can access properties of this object such as the request line (which contains the URI) and headers.
 
 ### 4.1 Useful Properties of the Request Object
 
-A detailed description of the [RequestObject Request Object] can be found on its Wiki page.
+A detailed description of the [[Request Object|Request-Object]] can be found on its Wiki page.
 
- request.requestLine.method::
+_request.requestLine.method_:
+
   The HTTP method (String).
- request.requestLine.uri::
+
+_request.requestLine.uri_:
+
   The URI (String).
- request.headers::
-  An array of HTTP [HeaderObject Header objects] sent with the request. The elements of the array are objects with String ''name'' and ''value'' properties.
+
+_request.headers_:
+
+  An array of HTTP [[Header objects|Header-Object]] sent with the request. The elements of the array are objects with String _name_ and _value_ properties.
 
 ## 5. Response Object
 
-A detailed description of the [ResponseObject Response Object] can be found on its Wiki page.
+A detailed description of the [[Response Object|Response-Object]] can be found on its Wiki page.
 
 ## 6. Context Object ( _ctx_ ) 
 
-The context object stores information about the module's environment (scan environment or proxy) and exposes the Vega API for generating alerts and accessing the knowledgebase. The context for a response processing module is different than the context for basic modules.
+The context object stores information about the module's environment (scan environment or proxy) and exposes the Vega [[API]] for generating alerts and accessing the knowledgebase. The context for a response processing module is different than the context for basic modules.
 
 ### 6.1 Generating Alerts
 
@@ -78,11 +83,16 @@ The request and response parameters are the same objects as were passed to the _
 
 The final parameter is a properties object, which is defined in this example anonymously. The properties object has as properties the following key/value pairs:
 
- output::
+_output_:
+
    A segment of data to be used in the "output" section of the alert. For example: matched content from the response body.
- resource:: 
+
+_resource_:
+ 
   The affected resource, to be included in the alert. This is often the URI, but it could be part of the URI.
- key:: 
+
+_key_:
+ 
    A unique string that can be used to prevent the generation of multiple alerts for the same issue. The scheme for generating such a string will depend on the characteristics of the module and is up to the module writer to design. In the below example, we generate the key from the web path. This is relatively simple, and more complex schemes to prevent duplicate alerts may be necessary (e.g. incorporating detected data from the response.):
 
     var key = request.requestLine.uri;
