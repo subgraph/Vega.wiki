@@ -1,4 +1,4 @@
-# Building Vega 
+[[Home]] > [[Building-Vega]] 
 
 Vega can either be built at the command-line (easier) or within Eclipse.  This page contains instructions for both.
 
@@ -105,3 +105,5 @@ http://www.eclipse.org/downloads/
 ### 11. Click "Launch an Eclipse application" to run Vega for the first time
 
 ![Launch Eclipse Application](https://support.subgraph.com/images/building/Launch.png)
+
+[[Home]] > [[Building-Vega]] 
