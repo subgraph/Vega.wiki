@@ -29,3 +29,5 @@ Returns the last Header object that matches _name_.
     boolean request.containsHeader(String name)
 
 Returns true if the request contains the header _name_.
+
+[[Home]] > [[API]]
