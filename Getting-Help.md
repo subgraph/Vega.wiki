@@ -19,3 +19,5 @@ Another option is to send your question the Vega-Users group:
 vega-users@googlegroups.com
 
 [[Home]] > [[Getting-Help]] 
+
+Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
