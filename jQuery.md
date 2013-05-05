@@ -10,6 +10,6 @@ JQuery is included in the Vega API and can be invoked on a response.document if 
 
 See modules such as _vauthhttp.js_ or _vautocomplete.js_, which use jQuery to analyze DOM elements for various attributes.
 
-[[Home]] > [[API]] > [[JQuery]]
+[[Home]] > [[API]] > [[jQuery]]
 
 Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
