@@ -1,3 +1,5 @@
+[[Home]] > [[Getting-Help]]
+ 
 # Getting Help with Vega
 
 Got a question that you can't find the answer to in our Wiki?
@@ -15,3 +17,5 @@ You can contact us via Twitter, [@subgraph](http://twitter.com/subgraph).
 Another option is to send your question the Vega-Users group:
 
 vega-users@googlegroups.com
+
+[[Home]] > [[Getting-Help]] 
