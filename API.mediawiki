@@ -8,9 +8,9 @@
 ! Internal
 ! DOM
 |-
-|  [[Request-Object|Request Objects]]    ||  [[Response-Processing-Modules|Response Processing Modules]]   ||   [[JQuery|JQuery]]
+|  [[Request-Object|Request Objects]]    ||  [[Response-Processing-Modules|Response Processing Modules]]   ||   [[HtmlDocument-Object|HtmlDocument]]
 |-
-|  [[Response-Object|Response Objects]]   ||   [[Response-Processing-Context-Object|Repsonse Processor Context Object]]     ||   
+|  [[Response-Object|Response Objects]]   ||   [[Response-Processing-Context-Object|Repsonse Processor Context Object]]     ||   [[JQuery|JQuery]]
 |-
 |  [[Header-Object|Header Objects]]   || [[Basic-Modules|Basic (Injection) Modules]] ||   
 |-
