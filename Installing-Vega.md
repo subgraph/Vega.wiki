@@ -29,7 +29,7 @@ See the [Troubleshooting](https://github.com/subgraph/Vega/wiki/Troubleshooting)
 
 3. Double click the Vega icon.
 
-## Once you are running: [[Getting Started With Vega|Vega-Scanner - part 1 of 4]]
+## Once you are running: [[Getting Started With Vega (pt. 1 of 4)|Vega-Scanner]]
 
 [[Home]] > [[Installing-Vega]] 
 
