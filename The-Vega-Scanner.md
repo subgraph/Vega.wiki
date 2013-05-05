@@ -1,3 +1,5 @@
+[[Home]] > [[The-Vega-Scanner]] 
+
 # Using the Vega Scanner 
 
 ## 1. Introduction
@@ -141,3 +143,5 @@ Here the details of the request and response can be viewed. The request can also
 13. Fastview Icons 
 
 Another way to get to the request viewer is to click on the icon in the status bar, in the bottom left corner. This will open up the fast view in a manner similar to when the request link is clicked on in an alert. There is also a fastview link to the console, which blinks when there is error output that has not been seen. 
+
+[[Home]] > [[The-Vega-Scanner]] 
