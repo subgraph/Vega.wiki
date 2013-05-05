@@ -8,11 +8,11 @@
 ! Internal
 ! DOM
 |-
-|  [[Request-JS-Object|Request Objects]]    ||  [[Response-Processing-Modules|Response Processing Modules]]   ||   [[JQuery|JQuery]]
+|  [[Request-Object|Request Objects]]    ||  [[Response-Processing-Modules|Response Processing Modules]]   ||   [[JQuery|JQuery]]
 |-
-|  [[Response-JS-Object|Response Objects]]   ||   [[BasicModules|Basic (Injection) Modules]]     ||   
+|  [[Response-Object|Response Objects]]   ||   [[Basic-Modules|Basic (Injection) Modules]]     ||   
 |-
-|  [[Header-Object|Header Objects]]   || [[PathState|PathState Objects]] ||  
+|  [[Header-Object|Header Objects]]   || [[PathState-Object|PathState Objects]] ||  
 |-
-|  [[HttpHost-Object|HttpHost Objects]] || [[IWebPath-JS-Object|IWebPathObjects]] || 
+|  [[HttpHost-Object|HttpHost Objects]] || [[IWebPath-Object|IWebPathObjects]] || 
 |}
