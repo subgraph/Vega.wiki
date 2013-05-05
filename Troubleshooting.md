@@ -17,3 +17,5 @@ Vega requires WebKit 1.0 and will fail if it is not installed. It can be install
 `sudo yum install webkitgtk`
 
 [[Home]] > [[Troubleshooting]] 
+
+Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
