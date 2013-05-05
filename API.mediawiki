@@ -12,11 +12,11 @@
 |-
 |  [[Response-Object|Response Objects]]   ||   [[Basic-Modules|Basic (Injection) Modules]]     ||   
 |-
-|  [[Header-Object|Header Objects]]   || [[PathState-Object|PathState Objects]] ||  
+|  [[Header-Object|Header Objects]]   || n/a || n/a
 |-
-|  [[HttpHost-Object|HttpHost Objects]] || [[IWebPath-Object|IWebPathObjects]] || 
+|  [[HttpHost-Object|HttpHost Objects]] || [[IWebPath-Object|IWebPathObjects]] || n/a
 |- 
-|  ||  || 
+| n/a || [[PathState-Object|PathState Objects]] || n/a 
 |-
-|  || [[IWebPath-Object|IWebPathObjects]] ||
+| n/a || [[IWebPath-Object|IWebPathObjects]] || n/a
 |}
