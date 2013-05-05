@@ -107,3 +107,5 @@ http://www.eclipse.org/downloads/
 ![Launch Eclipse Application](https://support.subgraph.com/images/building/Launch.png)
 
 [[Home]] > [[Building-Vega]] 
+
+Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
