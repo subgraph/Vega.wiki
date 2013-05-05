@@ -33,3 +33,5 @@ Returns the last Header object that matches _name_.
 Returns true if the request contains the header _name_.
 
 [[Home]] > [[API]]
+
+Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
