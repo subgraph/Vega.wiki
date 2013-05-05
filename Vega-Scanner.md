@@ -1,26 +1,26 @@
 [[Home]] > [[Vega-Scanner]] 
 
-# Using the Vega Scanner 
+# 1. Using the Vega Scanner 
 
-## 1. Introduction
+## Introduction
 
 When you start Vega for the first time, you will be in the scanner perspective. Vega has two perspectives: The scanner, and the proxy. We'll start the introduction with the scanner. The Vega scanner is an automated security testing tool that crawls a website, analyzing page content to find links and form parameters. Vega finds injection points, referred to as path state nodes, and runs modules written in Javascript to analyze them. Vega also runs Javascript modules on all responses sent back from the server during the scan.
 
-## 2. The scanner perspective
+## The scanner perspective
 
 ![Scanner perspective](http://support.subgraph.com/images/scanner/ScannerPerspective.png)
 
 The screenshot below shows the complete Vega scanner perspective. The parts that comprise it, such as "Website View", "Scan Info", etc., are moveable. To restore to the original layout, click on the "Window" menu item and select "Reset Perspective". This will reassemble the UI parts into this arrangement. This does not affect the data or operation of any current scan. 
 
-## 3. Workspaces
+## Workspaces
 
 Vega stores information about the current and past scans in a "workspace". Clearing the workspace will remove all scan data, including alerts and saved requests/responses. To do so, select the "File" menu item and click on "Reset Current Workspace".
 
-## 4. Preferences
+## Preferences
 
 Vega scans websites recursively, building an internal representation of the site in a tree-like data structure comprised of entities known as "path state nodes". Path state nodes can be directories, files, or files with POST or GET parameters. Complex websites can result in long scans and large path state data structures, so Vega offers configurable parameters that limit the scan scope in the scanner preferences. To access these parameters, click on the Window menu item and choose "Preferences". There are two sets of preferences associated with the scanner: Scanner preferences and Scanner debugging. Select Scanner debugging.
 
-## 5. Scanner Preferences
+## Scanner Preferences
 
 The scan limits are set in the scanner preferences. These include the following parameters: 
 
@@ -47,7 +47,7 @@ The scan limits are set in the scanner preferences. These include the following 
 
     This setting regulates the speed at which Vega scans.
 
-## 6. Scanner Debugging
+## Scanner Debugging
 
 The scanner debugging preferences contain settings intended for use during module development or debugging. 
 
@@ -58,7 +58,7 @@ The scanner debugging preferences contain settings intended for use during modul
 * Display debug output in console
     Enabling this will cause Vega to output verbose logging to the console. 
 
-## 7. Starting your first scan
+## Starting your first scan
 
 To start a scan, click the new scan icon at the top left corner. Alternatively, you can select the "Scan" menu bar item and click on "Start new Scan".
 
@@ -70,7 +70,7 @@ The user can either supply a base URI As the target, or edit a target scope. Tar
 
 For this tutorial, we will just enter a base URI. Clicking next will advance to the next wizard page.
 
-## 8. Modules
+## Modules
 
 ![Scanner modules](http://support.subgraph.com/images/scanner/NewScanWizard2.png)
 
@@ -91,7 +91,7 @@ Both types of modules can store information in the shared knowledge base and gen
 
 Remember: experiment with Vega on servers that belong to you and are not in production use. 
 
-## 9. Authentication and cookies
+## Authentication and cookies
 
 ![Authentication and cookies](https://support.subgraph.com/images/scanner/NewScanWizard3.png)
 
@@ -106,7 +106,7 @@ Credentials must be configured using Identities. The Vega Identities feature has
 
 Vega also permits the configuration of cookies that will be sent with all scanner requests. These can be added individually through the Wizard UI.
  
-## 9. Running a Scan
+## Running a Scan
 
 Vega will start crawling the target web application. Vega sends many requests. This is because in addition to analyzing the page content, the crawling engine does several tests on each potential path, trying to determine if it is a file or a directory. Vega also compares pages to each other, and tries to figure out what the 404 page looks like. Vega modules also send their own requests. 
 
@@ -114,11 +114,11 @@ The scan progress will be indicated with a progress bar. Note that the total num
 
 To stop an active scan, click the red icon with an "x" next to the new scan button. 
 
-## 10. Website View
+## Website View
 
 Vega will build a list in the top right corner of the paths crawled and seen. The greyed-out paths are those that that have not been accessed. Vega will not crawl links on other websites. 
 
-## 11. Alerts
+## Alerts
 
 [[https://support.subgraph.com/trac/raw-attachment/wiki/GettingStarted/ScanResultsCurrentPast.png]]
 
@@ -132,7 +132,7 @@ Clicking on an alert will open it in the central pane. To return to the scan sum
 
 The alert incorporates both dynamic content from the module and static content from a corresponding XML file. One great feature about alerts is the link to the saved request and response. To slide open a fastview with the message editor, click on the request link towards the bottom of the alert. 
 
-## 12. Viewing saved requests and responses from within alerts
+## Viewing saved requests and responses from within alerts
 
 [[https://support.subgraph.com/trac/raw-attachment/wiki/GettingStarted/AlertRequestLink.png]]
 
@@ -140,11 +140,11 @@ Clicking a request link like the one shown above will pop open the message viewe
 
 Here the details of the request and response can be viewed. The request can also be replayed by right clicking it in the request list just above the message content boxes. Doing this will open up the request editor, which is documented more extensively in the proxy tutorial. 
 
-13. Fastview Icons 
+## Fastview Icons 
 
 Another way to get to the request viewer is to click on the icon in the status bar, in the bottom left corner. This will open up the fast view in a manner similar to when the request link is clicked on in an alert. There is also a fastview link to the console, which blinks when there is error output that has not been seen. 
 
-## Continue to the next user guide: [[Using the Vega Proxy|Vega-Proxy]]
+## Continue to the next user guide: [[Using the Vega Proxy (pt. 2 of 4)|Vega-Proxy]]
 
 [[Home]] > [[Vega-Scanner]] 
 
