@@ -205,3 +205,5 @@ A module can obtain a List of all keys in the knowledge base with this method:
     List<String> context.propertyKeys()
 
 [[Home]] > [[API]] > [[Basic-Module-Context-Object]]
+
+Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
