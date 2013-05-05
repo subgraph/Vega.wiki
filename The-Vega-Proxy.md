@@ -1,4 +1,4 @@
-# The Vega Proxy
+[[Home]] > [[The-Vega-Proxy]] 
 
 ## 1. Intro
 
@@ -161,3 +161,5 @@ Select "Certificates", and then "File->Import".
 ![OS X Keychain CA cert import](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/OSX%20Keychain%20CA%20Cert%20Import.png)
 
 Locate the downloaded "ca.crt" file and then import it. The CA certificate will now be in the OS X certificate store. 
+
+[[Home]] > [[The-Vega-Proxy]] 
