@@ -14,5 +14,5 @@
 |-
 |  [[Header|Header Objects]]   || [[PathState|PathState Objects]] ||  
 |-
-|  [[HttpHost|HttpHost Objects]] || [[IWebPath|IWebPathObjects]] || 
+|  [[HttpHost|HttpHost Objects]] || [[IWebPath-JS-Object|IWebPathObjects]] || 
 |}
