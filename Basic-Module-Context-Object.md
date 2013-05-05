@@ -59,7 +59,6 @@ _response_:
   Object representing the HTTP response.
 
 _ctx_:
-
   Object storing information about the module context. The context object also exposes the Vega API.
 
 ## Tracking Multiple Responses
