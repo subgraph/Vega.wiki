@@ -8,7 +8,7 @@ The Vega crawler analyzes pages, extracting URIs and processing forms. Vega deco
 
 Basic modules that have been selected to run are run once on each path state node. 
 
-Every basic module must declare two things: a ''module'' object, and an ''initialize()'' function. Callback functions must be defined if requests are submitted to the Vega crawler.
+Every basic module must declare two things: a _module_ object, and an _initialize()_ function. Callback functions must be defined if requests are submitted to the Vega crawler.
 
 ## Module Object
 
@@ -43,4 +43,4 @@ The Vega API for modules is exposed through the [[Basic Module Context Object|Ba
 
 ## Design of a Basic Module
 
-Basic modules can queue additional requests to be sent and register callbacks to handle the responses. These can be entirely new requests or fuzzing of parametric or non-parametric path state nodes. The API for this is documented in the [[BasicModule Context|BasicModule-Context-Object wiki page. The callback functions perform the analysis of the vulnerability check and can generate an alert, if appropriate to do so.
+Basic modules can queue additional requests to be sent and register callbacks to handle the responses. These can be entirely new requests or fuzzing of parametric or non-parametric path state nodes. The API for this is documented in the [[BasicModule Context|BasicModule-Context-Object]] wiki page. The callback functions perform the analysis of the vulnerability check and can generate an alert, if appropriate to do so.
