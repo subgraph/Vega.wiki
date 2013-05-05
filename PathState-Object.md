@@ -69,3 +69,5 @@ The fingerprint of the response from the original request sent for the path stat
     IPageFingerprint ps.getPathFingerPrint()
 
 [[Home]] > [[API]] > [[PathState-Object]]
+
+Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
