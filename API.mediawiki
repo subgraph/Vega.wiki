@@ -14,9 +14,9 @@
 |-
 |  [[Header-Object|Header Objects]]   || [[Basic-Modules|Basic (Injection) Modules]] ||   
 |-
-|  [[HttpHost-Object|HttpHost Objects]] || [[Basic-Module-Context-Object|Basic Module Context Object]] || n/a
+|  [[HttpHost-Object|HttpHost Objects]] || [[Basic-Module-Context-Object|Basic Module Context Object]] ||   
 |- 
-| n/a || [[PathState-Object|PathState Objects]] || n/a 
+|    || [[PathState-Object|PathState Objects]] || n/a 
 |-
-| n/a || [[IWebPath-Object|IWebPathObjects]] || n/a
+|    || [[IWebPath-Object|IWebPathObjects]] || n/a
 |}
