@@ -15,4 +15,6 @@
 |  [[Installing-Vega|Installing Vega]]   || [[The-Vega-Proxy-Scanner|Using the Proxy Scanner]] ||  [[Building-Vega|Building Vega from Source]]
 |-
 |  [[Troubleshooting|Installation Troubleshooting]] || [[Credential-Scanning|Scanning with Credentials]] || [[Reporting-Bugs-and-Feature-Requests|Reporting Bugs & Requesting Features]]
+|-
+|  [[Getting-Help|Getting Help]] || - || - 
 |}
