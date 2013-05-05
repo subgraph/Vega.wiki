@@ -8,7 +8,7 @@
 
 Vega is a platform for testing the security of web applications. Vega is GUI based, written in Java, and runs on Linux, OS X, and Windows. Vega can be easily extended with modules written in Javascript.
 
-Vega is developed by [Subgraph](http://www.subgraph.com Subgraph), an open source security startup based in Montreal, Canada.
+Vega is developed by [Subgraph](http://www.subgraph.com), an open source security startup based in [Montreal, Canada](http://www.subgraph.com/contact.html).
 
 ## What does it do?
 
