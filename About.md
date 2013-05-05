@@ -59,4 +59,4 @@ The Vega scanner owes much to the innovative work implemented in [Skipfish](http
 
 [[Home]] > [[About]] 
 
-Have feedback on our documentation? Please [[Contact|tell us]].
+Have feedback on our documentation? Please [[tell us|Contact]].
