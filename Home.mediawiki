@@ -1,4 +1,4 @@
-![Subgraph Vega](https://support.subgraph.com/images/AboutVega/vega_small.png)
+[[File:https://support.subgraph.com/images/AboutVega/vega_small.png]]
 
 == Vega Documentation ==
 
