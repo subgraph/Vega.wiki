@@ -17,7 +17,7 @@ Creating identities representing HTTP Basic, HTTP Digest, and NTLM credentials i
 
 Macros are stored requests representing client login sequences. Vega allows for the user to replay a login request made recorded by the proxy prior to an automated scan. This permits the automated scanner to authenticate itself to the application. 
 
-### 1. Log into to the application through the proxy
+### 1. Log into the application through the proxy
 
 You must do this so that Vega records the login request with the credentials, so that it can be replayed later automatically. Click [[here|The-Vega-Proxy]] for a tutorial on how to use the Vega proxy. 
 
