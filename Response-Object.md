@@ -1,3 +1,5 @@
+[[Home]] > [[API]] > [[Response-Object]]
+
 # Response Objects
 
 Response objects store information about a HTTP response.
@@ -61,3 +63,5 @@ Returns the first [[Header|Header-Object]] with the specified name, or null if n
     response.getHeaders(name)
 
 Returns an array of [[Header|Header-Object]] objects for the given name.  If no such headers exist, returns an empty array.
+
+[[Home]] > [[API]] > [[Response-Object]]
