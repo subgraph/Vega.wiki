@@ -1,4 +1,4 @@
-# Path State Object
+[[Home]] > [[API]] > [[PathState-Object]]
 
 ## Intro
 
@@ -67,3 +67,5 @@ Creates an altered request with "value" as the fuzz value.
 The fingerprint of the response from the original request sent for the path state node can be obtained and used for comparison within a module:
 
     IPageFingerprint ps.getPathFingerPrint()
+
+[[Home]] > [[API]] > [[PathState-Object]]
