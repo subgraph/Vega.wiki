@@ -144,6 +144,8 @@ Here the details of the request and response can be viewed. The request can also
 
 Another way to get to the request viewer is to click on the icon in the status bar, in the bottom left corner. This will open up the fast view in a manner similar to when the request link is clicked on in an alert. There is also a fastview link to the console, which blinks when there is error output that has not been seen. 
 
+## Continue reading to the next user guide: [[Using the Vega Proxy|Vega-Proxy]]
+
 [[Home]] > [[Vega-Scanner]] 
 
 Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
