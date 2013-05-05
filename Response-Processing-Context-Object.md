@@ -1,3 +1,5 @@
+[[Home]] > [[API]] > [[Response-Processing-Context-Object]]
+
 # Response Processing Modules: Context OBject
 
 The context object stores information about the module's environment (scan environment or proxy) and exposes the Vega [[API]] for generating alerts and accessing the knowledgebase. The context for a response processing module is different than the context for basic modules.
@@ -68,3 +70,4 @@ A module can obtain a List of all keys in the knowledge base with this method:
 
     List<String> context.propertyKeys()
 
+[[Home]] > [[API]] > [[Response-Processing-Context-Object]]
