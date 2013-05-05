@@ -12,7 +12,7 @@
 |-
 |  [[Response-Object|Response Objects]]   ||   [[Response-Processing-Context-Object|Repsonse Processor Context Object]]     ||   
 |-
-|  [[Header-Object|Header Objects]]   || [[Basic-Modules|Basic (Injection) Modules]] || n/a
+|  [[Header-Object|Header Objects]]   || [[Basic-Modules|Basic (Injection) Modules]] ||   
 |-
 |  [[HttpHost-Object|HttpHost Objects]] || [[Basic-Module-Context-Object|Basic Module Context Object]] || n/a
 |- 
