@@ -1,4 +1,4 @@
-# IWebPath Objects
+[[Home]] > [[API]] > [[IWebPath-Object]]
 
 Paths and path components in a web application are represented as instances of the IWebPath object.
 
@@ -29,3 +29,5 @@ Returns one of the following types:
 * PATH_UNKNOWN
 * PATH_DIRECTORY
 * PATH_FILE
+
+[[Home]] > [[API]] > [[IWebPath-Object]]
