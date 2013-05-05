@@ -1,4 +1,4 @@
-# 4. Identities and Macros
+[[Home]] > [[Identities]] 
 
 # 4. Identities and Macros
 
@@ -46,3 +46,5 @@ Select _macro_ as the credential type, and click _Next_.
 ### 7. You may now perform an authenticated automated scan (don't forget to exclude the application logout link..) 
 
 ![Start a Scan With the Identity](https://support.subgraph.com/images/CredentialScan/StartScanIdentity.png)
+
+[[Home]] > [[Identities]] 
