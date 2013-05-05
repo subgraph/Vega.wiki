@@ -52,3 +52,5 @@ The icon in the bottom left corner will blink to notify the user of an alert gen
 ![Proxy scanner alert](https://support.subgraph.com/images/proxyscanner/ProxyScannerAlert.png)
 
 [[Home]] > [[Vega-Proxy-Scanner]] 
+
+Have feedback on Vega? Our documentation? Please [[tell us|Contact]].
