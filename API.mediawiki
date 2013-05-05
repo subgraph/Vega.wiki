@@ -12,7 +12,7 @@
 |-
 |  [[Request-Object|Request Objects]]    ||  [[Response-Processing-Modules|Response Processing Modules]]   ||   [[HtmlDocument-Object|HtmlDocument]]
 |-
-|  [[Response-Object|Response Objects]]   ||   [[Response-Processing-Context-Object|Repsonse Processor Context Object]]     ||   [[JQuery|JQuery]]
+|  [[Response-Object|Response Objects]]   ||   [[Response-Processing-Context-Object|Repsonse Processor Context Object]]     ||   [[jQuery|jQuery]]
 |-
 |  [[Header-Object|Header Objects]]   || [[Basic-Modules|Basic (Injection) Modules]] ||   
 |-
