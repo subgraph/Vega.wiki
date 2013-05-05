@@ -8,7 +8,7 @@
 ! Internal
 ! DOM
 |-
-|  [[Request-JS-Object|Request Objects]]    ||  [[Response-Processing-Modules|Fesponse Processing Modules]]   ||   [[JQuery|JQuery]]
+|  [[Request-JS-Object|Request Objects]]    ||  [[Response-Processing-Modules|Response Processing Modules]]   ||   [[JQuery|JQuery]]
 |-
 |  [[Response-JS-Object|Response Objects]]   ||   [[BasicModules|Basic (Injection) Modules]]     ||   
 |-
