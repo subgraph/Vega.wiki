@@ -1,6 +1,6 @@
-[[Home]] > [[API]] > [[JQuery]]
+[[Home]] > [[API]] > [[jQuery]]
 
-## Using JQuery within a module
+## Using jQuery within a module
 
 JQuery is included in the Vega API and can be invoked on a response.document if a DOM is extracted from the response body, e.g.:
 
