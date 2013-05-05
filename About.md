@@ -58,3 +58,5 @@ other individuals and projects, and includes code from the following:
 The Vega scanner owes much to the innovative work implemented in [Skipfish](http://code.google.com/p/skipfish/ Skipfish) by Michal Zalewski. 
 
 [[Home]] > [[About]] 
+
+Have feedback on our documentation? Please [[Contact|tell us]].
