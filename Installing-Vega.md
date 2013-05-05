@@ -30,3 +30,5 @@ See the [Troubleshooting](https://github.com/subgraph/Vega/wiki/Troubleshooting)
 3. Double click the Vega icon.
 
 [[Home]] > [[Troubleshooting]] 
+
+Have feedback on our documentation? Please [[tell us|Contact]].
