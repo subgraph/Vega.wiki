@@ -1,6 +1,6 @@
 [[Home]] > [[Vega-Proxy-Scanner]] 
 
-# Using the Vega Proxy Scanner
+# 3. Using the Vega Proxy Scanner
 
 ## Introduction
 
@@ -51,7 +51,7 @@ The icon in the bottom left corner will blink to notify the user of an alert gen
 
 ![Proxy scanner alert](https://support.subgraph.com/images/proxyscanner/ProxyScannerAlert.png)
 
-## Continue to the next user guide: [[Authenticated Scanning with Identities|Identities]]
+## Continue to the next user guide: [[Authenticated Scanning with Identities (pt. 4 of 4)|Identities]]
 
 [[Home]] > [[Vega-Proxy-Scanner]] 
 
