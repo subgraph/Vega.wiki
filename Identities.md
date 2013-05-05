@@ -1,6 +1,6 @@
 # 4. Identities and Macros
 
-# Ffdsfs
+# 4. Identities and Macros
 
 Identities store credential sets for the Vega automated scanner:
 * HTTP Basic/Digest
