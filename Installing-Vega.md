@@ -1,7 +1,5 @@
 [[Home]] > [[Troubleshooting]] 
 
-# Installing Vega
-
 There are some known issues with the Vega beta that may affect Linux and Windows users. 
 
 See the [Troubleshooting](https://github.com/subgraph/Vega/wiki/Troubleshooting) page for information if you encounter problems with the vanilla install.
