@@ -19,6 +19,6 @@
 |  [[Getting-Help|Getting Help]] || - || - 
 |}
 
-Have feedback on Vega? Our documentation? Please [[Contact|tell us]].
-
 [[https://support.subgraph.com/images/AboutVega/vega_small.png]]
+
+Have feedback on Vega? Our documentation? Please [[Contact|tell us]].
