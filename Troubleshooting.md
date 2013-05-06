@@ -10,7 +10,7 @@ Vega requires WebKit 1.0 and will fail if it is not installed. It can be install
 
 ### On Ubuntu/Debian systems:
 
-`sudo apt-get install libwebkitgtk-1.0-0`
+`sudo apt-get install libwebkitgtk-1.0`
  
 ### On Fedora systems:
 
