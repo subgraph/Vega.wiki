@@ -10,7 +10,7 @@ When you start Vega for the first time, you will be in the scanner perspective. 
 
 ![Scanner perspective](http://support.subgraph.com/images/scanner/ScannerPerspective.png)
 
-The screenshot below shows the complete Vega scanner perspective. The parts that comprise it, such as "Website View", "Scan Info", etc., are moveable. To restore to the original layout, click on the "Window" menu item and select "Reset Perspective". This will reassemble the UI parts into this arrangement. This does not affect the data or operation of any current scan. 
+The screenshot above shows the complete Vega scanner perspective. The parts that comprise it, such as "Website View", "Scan Info", etc., are moveable. To restore to the original layout, click on the "Window" menu item and select "Reset Perspective". This will reassemble the UI parts into this arrangement. This does not affect the data or operation of any current scan. 
 
 ## Workspaces
 
