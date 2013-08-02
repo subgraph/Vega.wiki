@@ -55,7 +55,7 @@ other individuals and projects, and includes code from the following:
 
 [Google, Inc.](http://www.google.com)
 
-The Vega scanner owes much to the innovative work implemented in [Skipfish](http://code.google.com/p/skipfish/ Skipfish) by Michal Zalewski. 
+The Vega scanner owes much to the innovative work implemented in [Skipfish](http://code.google.com/p/skipfish/Skipfish) by Michal Zalewski. 
 
 [[Home]] > [[About]] 
 
