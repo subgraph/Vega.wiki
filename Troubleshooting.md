@@ -4,11 +4,11 @@
 
 Make sure that you download the version of Vega that corresponds to your JRE. If you have 32-bit Java, you'll need to install 32-bit Vega, even if your OS is 64-bit. 
 
-## Failed to create the Java Virtual Machine
+### Failed to create the Java Virtual Machine
 
 This error can occur when starting Vega on 32-bit Windows systems. It is because the Vega memory requirements for the max heap size can't be met. 
 
-### Solution:
+Solution:
 
 Edit the Vega.ini file in the Vega directory and change the value of the -Xmx parameter to 1536m or lower, save the file, and then restart Vega.
                                                
