@@ -80,11 +80,11 @@ The message viewer supports some limited content analysis capabilities, which wi
 
 Right clicking on a request will produce a button to replay it. Clicking on this button will open a request editor view. 
 
-![Selecting request to replay](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/Proxy%20-%20Replay%20Request.png)
+![Selecting request to replay](https://support.subgraph.com/images/proxy/Proxy%20-%20Replay%20Request.png)
 
 The request editor is a central part of using the Vega proxy.
  
-![Header editor text](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/Proxy%20Request%20Editor%20-%20Free%20Text.png)
+![Header editor text](https://support.subgraph.com/images/proxy/Proxy%20Request%20Editor%20-%20Free%20Text.png)
 
 The headers can be edited in the free text box, as shown above, or in a structured table view: 
 
@@ -92,7 +92,7 @@ The headers can be edited in the free text box, as shown above, or in a structur
 
 As an example, we will replay a request and modify the URI of the request line in order to produce a 404 error. To send a request that has been modified, click the green arrow in the top right corner of the request editor view. 
 
-![Proxy request editor send modified request](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/Proxy%20Request%20Editor%20-%20Response.png)
+![Proxy request editor send modified request](https://support.subgraph.com/images/proxy/Proxy%20Request%20Editor%20-%20Response.png)
 
 It worked! The modified request line produced a 404. The response is visible in the box below where the request is displayed. 
 
@@ -100,27 +100,27 @@ It worked! The modified request line produced a 404. The response is visible in 
 
 Vega also supports interception of requests and responses for review and manipulation before passing them on to the web server or the requesting web client. The interceptor can be accessed by clicking on the "Intercept" tab. It displays two sections: one to view the request, and one to view the resulting response. 
 
-![Proxy interceptor](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/Proxy%20Interceptor.png)
+![Proxy interceptor](https://support.subgraph.com/images/proxy/Proxy%20Interceptor.png)
 
 ## Configuring Breakpoints
 
 We can configure Vega to stop and hold all requests (or responses) or only those that meet certain criteria known as breakpoints. To configure interception of requests or responses, click the double pause icon in the appropriate section. 
 
-![Configuring a breakpoint](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/Proxy%20Interceptor%20Breakpoints.png)
+![Configuring a breakpoint](https://support.subgraph.com/images/proxy/Proxy%20Interceptor%20Breakpoints.png)
 
 Once interception has been enabled, you can continue browsing through the proxy. When a request or response that matches interception criteria is received by the proxy, the browser will wait while the message is pending. The proxy will indicate this in a status bar notification: 
 
-![Interceptor notification](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/Proxy%20Interceptor%20Notification.png)
+![Interceptor notification](https://support.subgraph.com/images/proxy/Proxy%20Interceptor%20Notification.png)
 
 To view the pending messages, check the Intercept tab in the proxy interface. 
 
-![Proxy pending request](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/Proxy%20Pending%20Request.png)
+![Proxy pending request](https://support.subgraph.com/images/proxy/Proxy%20Pending%20Request.png)
 
 ## Intercept queue
 
 The message (in this case, a request) can then be edited if desired. The pending message can be forwarded to its destination by clicking the green arrow icon in the top right corner. Alternatively, clicking the stop icon beside the green arrow icon will drop the message. After a message has been forwarded or dropped, the next pending message will be displayed.
 
-![Intercept queue](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/Proxy%20-%20Intercept%20Queue.png) 
+![Intercept queue](https://support.subgraph.com/images/proxy/Proxy%20-%20Intercept%20Queue.png) 
 
 The "Intercept Queue" tab displays a list of requests or responses that have been intercepted and are pending forwa. Double clicking an item in this list will open the message in the "Intercept" tab. It is also possible to forward or drop one or more messages by right-clicking a selection made in the list. 
 
@@ -128,7 +128,7 @@ The "Intercept Queue" tab displays a list of requests or responses that have bee
 
 After the browser has been configured to use the proxy, it may be desirable to use the browser without having Vega perform any processing or interception. Passthrough Mode, which is enabled by clicking on the fourth icon in the top left corner, prevents Vega from logging requests, intercepting messages, and passing responses through scanner response processing modules. 
 
-![Proxy passthrough mode](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/Passthrough.png)
+![Proxy passthrough mode](https://support.subgraph.com/images/proxy/Passthrough.png)
 
 ## HTTPS Interception 
 
@@ -136,19 +136,19 @@ When the browser makes a request to a HTTPS server, Vega intercepts the certific
 
 Because this is a forged certificate, the browser will complain that it was issued by an invalid authority. The certificate details in this instance follow: 
 
-![MITM cert details](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/HTTPS%20MITM%20-%20Certificate%20details.png)
+![MITM cert details](https://support.subgraph.com/images/proxy/HTTPS%20MITM%20-%20Certificate%20details.png)
 
 ## CA Certificate 
 
 Vega automatically creates a CA signing certificate that can be imported into your browser to make the HTTPS interception more seamless. To get it, visit the magic, hardcoded URI ​http://vega/ca.crt. 
 
-![Magic proxy CA cert URI](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/HTTP%20MITM%20-%20CA%20Cert%20Proxy%20URI.png)
+![Magic proxy CA cert URI](https://support.subgraph.com/images/proxy/HTTP%20MITM%20-%20CA%20Cert%20Proxy%20URI.png)
 
 ## Firefox Import
 
 Doing so in Firefox will prompt the user to import the certificate. The certificate should be configured to authorize web sites: 
 
-![Mozilla CA cert import](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/HTTPS%20MITM%20-%20Firefox%20CA%20Cert%20import.png)
+![Mozilla CA cert import](https://support.subgraph.com/images/proxy/HTTPS%20MITM%20-%20Firefox%20CA%20Cert%20import.png)
 
 ## Chrome Import
 
@@ -156,11 +156,11 @@ If using Chrome, the certificate will be downloaded and must be imported manuall
 
 On OS X, Chrome opens Keychain, where the downloaded certificate must be imported. 
 
-![Keychain import](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/Keychain%20Import.png)
+![Keychain import](https://support.subgraph.com/images/proxy/Keychain%20Import.png)
 
 Select "Certificates", and then "File->Import". 
 
-![OS X Keychain CA cert import](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/OSX%20Keychain%20CA%20Cert%20Import.png)
+![OS X Keychain CA cert import](https://support.subgraph.com/images/proxy/OSX%20Keychain%20CA%20Cert%20Import.png)
 
 Locate the downloaded "ca.crt" file and then import it. The CA certificate will now be in the OS X certificate store. 
 
