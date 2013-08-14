@@ -13,7 +13,7 @@ To configure Firefox to use the Vega proxy, do the following:
 3. Select the "Network" tab
 4. Click on "Settings"
 
-The following dialog should pop-up permitting input of proxy settings: 
+The following dialog should pop-up permitting input of proxy settings. By default, the Vega proxy listens on port 8888. The general proxy configuration is depicted below: 
 
 ![Firefox Configuration](https://support.subgraph.com/images/proxy/Proxy-Firefox-Config.png)
 
