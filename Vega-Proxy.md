@@ -84,11 +84,11 @@ Right clicking on a request will produce a button to replay it. Clicking on this
 
 The request editor is a central part of using the Vega proxy.
  
-![Header editor text](https://support.subgraph.com/images/proxy/Proxy-Request-Editor-FreeText.png)
+![Header editor text](https://support.subgraph.com/images/proxy/Proxy-Request-Editor-Freetext.png)
 
 The headers can be edited in the free text box, as shown above, or in a structured table view: 
 
-![Headers table view](https://support.subgraph.com/trac/raw-attachment/wiki/ProxyIntro/Proxy-Request-Editor-Headers-Table.png)
+![Headers table view](https://support.subgraph.com/images/proxy/Proxy-Request-Editor-Headers-Table.png)
 
 As an example, we will replay a request and modify the URI of the request line in order to produce a 404 error. To send a request that has been modified, click the green arrow in the top right corner of the request editor view. 
 
