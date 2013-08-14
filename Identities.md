@@ -2,6 +2,8 @@
 
 # 4. Identities and Macros
 
+Please note that we have a video on this topic: http://www.youtube.com/watch?v=Yw2UbKivkgQ&feature=youtu.be
+
 Identities store credential sets for the Vega automated scanner:
 * HTTP Basic/Digest
 * NTLM
