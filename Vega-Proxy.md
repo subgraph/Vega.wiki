@@ -136,7 +136,7 @@ When the browser makes a request to a HTTPS server, Vega intercepts the certific
 
 Because this is a forged certificate, the browser will complain that it was issued by an invalid authority. The certificate details in this instance follow: 
 
-![MITM cert details](https://support.subgraph.com/images/proxy/HTTPS%20MITM%20-%20Certificate%20details.png)
+![MITM cert details](https://support.subgraph.com/images/proxy/HTTPS-MITM-Certificate-details.png)
 
 ## CA Certificate 
 
