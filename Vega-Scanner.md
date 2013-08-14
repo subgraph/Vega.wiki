@@ -102,7 +102,7 @@ Vega supports the configuration of credentials for performing automated scans wh
 * NTLM
 * Macro (form based authentication)
 
-Credentials must be configured using Identities. The Vega Identities feature has its own [[Wiki page|Identities]].
+Credentials must be configured using Identities. The Vega Identities feature has its own [[Wiki page|Identities]]. There is also a short video tutorial here: http://www.youtube.com/watch?v=Yw2UbKivkgQ.
 
 Vega also permits the configuration of cookies that will be sent with all scanner requests. These can be added individually through the Wizard UI.
  
