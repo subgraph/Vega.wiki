@@ -39,7 +39,7 @@ Select _macro_ as the credential type, and click _Next_.
 
 ### 5. Highlight the item and click _finish_
 
-![Macro Creation Finish](https://support.sugbgraph.com/images/CredentialScan/MacroCreateFinish.png)
+![Macro Creation Finish](https://support.sugbgraph.com/images/CredentialScan/CreateMacroFinish.png)
 
 ### 6. Finish creating the identity, now bound to the macro you just created
 
