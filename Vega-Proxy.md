@@ -60,7 +60,7 @@ The list of requests can get long, so it's possible to filter the list to narrow
 
 Request filter rules can then then be set, for example to list only those requests where the hostname contains "subgraph". Once filter rules have been added to the list, only those requests and responses matching all of the filters will be displayed. 
 
-![Reset the requestl log filter.](https://support.subgraph.com/images/proxy/ResetRequestLogFilter.png)
+![Reset the request log filter.](https://support.subgraph.com/images/proxy/ResetRequestLogFilter.png)
 
 Request logs indicate the presence of filter rules visually by alternating the background color of rows (requests) between light and dark shades of cyan. Clicking the green cycle icon beside the sieve icon clears the request filter.
 
