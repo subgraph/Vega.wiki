@@ -120,11 +120,11 @@ Vega will build a list in the top right corner of the paths crawled and seen. Th
 
 ## Alerts
 
-[[https://support.subgraph.com/trac/raw-attachment/wiki/GettingStarted/ScanResultsCurrentPast.png]]
+[[https://support.subgraph.com/images/scanner/ScanResultsCurrentPast.png]]
 
 As the scan progresses, instances of alerts will appear in the summary box shown in the previous screenshot. The alerts that correspond to each instance can be found in the box to the lower right. 
 
-[[https://support.subgraph.com/trac/raw-attachment/wiki/GettingStarted/ScanAlerts.png]]
+[[https://support.subgraph.com/images/scanner/ScanAlerts.png]]
 
 Opening up the scan results will reveal a tree of alerts, with severity at the highest level, followed by type, and then path instance. Both current and previous scan results for the workspace are listed. The target icon representing the current scan will be blinking until it is finished. 
 
@@ -134,7 +134,7 @@ The alert incorporates both dynamic content from the module and static content f
 
 ## Viewing saved requests and responses from within alerts
 
-[[https://support.subgraph.com/trac/raw-attachment/wiki/GettingStarted/AlertRequestLink.png]]
+[[https://support.subgraph.com/images/scanner/AlertRequestLink.png]]
 
 Clicking a request link like the one shown above will pop open the message viewer, with the associated request and response already selected: 
 
