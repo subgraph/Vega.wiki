@@ -100,7 +100,7 @@ It worked! The modified request line produced a 404. The response is visible in 
 
 Vega also supports interception of requests and responses for review and manipulation before passing them on to the web server or the requesting web client. The interceptor can be accessed by clicking on the "Intercept" tab. It displays two sections: one to view the request, and one to view the resulting response. 
 
-![Proxy interceptor](https://support.subgraph.com/images/proxy/Proxy%20Interceptor.png)
+![Proxy interceptor](https://support.subgraph.com/images/proxy/Proxy-Interceptor.png)
 
 ## Configuring Breakpoints
 
