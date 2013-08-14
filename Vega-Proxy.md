@@ -8,7 +8,7 @@
 
 The intercepting proxy is situated between the browser and the web server hosting the application being tested. The proxy can peer inside all requests that come from the browser and all responses that are returned from the server. Vega can also intercept requests and responses, holding those of interest, so that they can be modified before being passed on. HTTPS communications are handled with dynamically generated certificates signed by a Vega generated signing certificate that can be imported into the browser certificate store.
 
-Your browser must be configured to use the proxy. Click here for instructions on configuring various browsers to use the Vega proxy.
+Your browser must be configured to use the proxy. Click [[here|Browser-Proxy-Config]] for instructions on configuring various browsers to use the Vega proxy.
 
 ## Preferences
 
