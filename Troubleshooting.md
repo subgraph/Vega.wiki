@@ -16,7 +16,7 @@ The line should read -Xmx1536m or -Xmx1024m instead of -Xmx2048m.
 
 ## Known Installation Issues on Linux
 
-Vega requires WebKit 1.0 and will fail if it is not installed. It can be installed through the package managers included with most Linux distributions.
+Due to a Xulrunner incompatibility with Eclipse, Vega requires WebKit 1.0 and will fail if it is not installed. The error will instruct the user to set the 'MOZILLA_FIVE_HOME' environment variable to the Xulrunner location. Ignore this. Use libwebkit-gtk - it can be installed through the package managers included with most Linux distributions.
 
 ### On Ubuntu/Debian systems:
 
