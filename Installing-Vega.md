@@ -12,9 +12,9 @@ See the [Troubleshooting](https://github.com/subgraph/Vega/wiki/Troubleshooting)
 
 3. Change into your home directory and run ./Vega.
 
-## OS X
+## macOS
 
-1. Download and mount the Vega disk image corresponding to your architecture (32-bit or 64-bit).
+1. Download and mount the Vega disk image corresponding to your architecture ([32-bit](https://support.subgraph.com/downloads/Vega.dmg) or [64-bit](https://support.subgraph.com/downloads/Vega64.dmg)).
 
 2. Open it.
 
